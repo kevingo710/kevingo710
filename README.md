@@ -40,7 +40,7 @@ Every run is recorded in Neo4j so it can be inspected afterwards. [Live demo](ht
 
 Small things I build in my own time, for myself and the people around me.
 
-- 🇮🇹 **[Italiano per te](https://italianoperte.app)**: my final project for the CPIA course, after moving from Ecuador to Italy. I turned my notes for the CILS B1 exam into an iPhone app, so classmates could review in 10 minutes a day, with help in Spanish.
+- 🇮🇹 **[Italiano per te](https://italianoperte.app)** (App Store, Ecuador only): my final project for the CPIA course, after moving from Ecuador to Italy. I turned my notes for the CILS B1 exam into an iPhone app, so classmates could review in 10 minutes a day, with help in Spanish.
 - ⌚ **Forja** (in development): a training app for obstacle and trail races that reads Apple Watch data and proposes changes to each session. Daily coaching runs on device; planning with Claude is opt-in.
 - 📲 **[scriptable-toolkit](https://github.com/kevingo710/scriptable-toolkit)**: iOS scripts for Scriptable, like a spoken morning briefing I trigger from Shortcuts.
 
